@@ -1,0 +1,124 @@
+# n=int(input("enter any number"))
+# i=1
+# while i<=n:
+#     print(i*'*')
+#     i=i+1
+
+
+
+# n=int(input("enter any number"))
+# i=n
+# while i>=1:
+#     print('*'*i)
+#     i=i-1
+
+
+# n=int(input("enter any number"))
+# i=1
+# while i<=n:
+#     print(' '*(n-i)+'*'*i)
+#     i=i+1
+
+
+# n=int(input("enter any number"))
+
+# i=n
+# while i>=1:
+#     print(' '*(n-i)+'*'*i)
+#     i=i-1
+
+
+# n=int(input("enter any number"))
+# i=1
+# while i<=n:
+#     print(' '*(n-i)+' *'*i)
+#     i=i+1
+
+
+# n=int(input("enter any number"))
+
+# i=n
+# while i>=1:
+#     print(' '*(n-i)+' *'*i)
+#     i=i-1
+
+
+
+# x=int(input("enter any number"))
+# y=int(input("enter any number"))
+
+# tmp=x
+# x=y
+# y=tmp
+# print('first number is',x)
+# print('second number is',y)
+
+
+# x=input('enter any string')
+# y=input('enter any string')
+
+# name1=sorted(x)
+# name2=sorted(y)
+
+# if name1==name2:
+#     print('anagram')
+
+# else:
+#     print('not a anagram')
+
+
+# year=int(input("enter any year"))
+
+# if (year%4==0 and year%100 !=0) or (year%400==0 and year%100==0):
+#     print('leep year')
+
+# else:
+#     print('not a leep year')    
+
+
+# x=int(input("enter any number"))
+# y=int(input("enter any number"))
+
+# max_num=max(x,y)
+# while True:
+
+#     if (max_num%x==0 or max_num%y==0):
+#         break
+#     max_num=max_num+1
+# print(max_num)
+
+
+# x=int(input("enter any number"))
+# fact=1
+
+# i=1
+# while i<=x:
+#     fact=fact*i
+#     print(fact)
+#     i=i+1
+
+
+# import random
+# def psw():
+#     x=int(input("Enter any number"))
+#     character='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890'
+#     return''.join(random.choice(character) for i in range(x))
+# print(psw())
+
+
+# start=int(input("enter any number"))
+# end=int(input("enter any number"))
+
+# for num in range(start,end+1):
+#     print("table is",num)
+#     for i in range(1,11):
+#         print(f"{num}X{i}={num*i}")
+
+
+# start=int(input("enter any number"))
+# end=int(input("enter second number"))
+# sum=0
+
+# for i in range(start,end+1):
+#     sum=sum+i
+# print(sum)
